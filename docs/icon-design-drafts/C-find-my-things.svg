@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256">
+  <title>物迹 · 定位入盒</title>
+  <rect width="256" height="256" fill="#FDEEE4"/>
+  <path d="M50 139V182C50 195 61 205 74 205H182C195 205 206 195 206 182V139" fill="#FFFDF9" stroke="#BC6030" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M49 139H78M178 139H207" fill="none" stroke="#BC6030" stroke-width="11" stroke-linecap="round"/>
+  <path d="M128 39C101 39 79 60 79 88C79 113 97 132 120 159C124 163 132 163 136 159C159 132 177 113 177 88C177 60 155 39 128 39Z" fill="#D97742"/>
+  <circle cx="128" cy="88" r="19" fill="#FFFDF9"/>
+  <rect x="113" y="181" width="30" height="7" rx="3.5" fill="#E6C4AA"/>
+</svg>

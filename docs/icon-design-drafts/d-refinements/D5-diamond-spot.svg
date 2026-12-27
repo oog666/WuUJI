@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256">
+  <title>物迹 · D5 菱形归位</title>
+  <rect width="256" height="256" fill="#F4E7CF"/>
+  <path d="M94 67L51 110C41 120 41 136 51 146L110 205C120 215 136 215 146 205L205 146C215 136 215 120 205 110L162 67" fill="none" stroke="#92552C" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M104 105L87 122C83 126 83 130 87 134L123 170C126 173 130 173 133 170L169 134C173 130 173 126 169 122L152 105" fill="none" stroke="#733A1D" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="54" r="20" fill="#3F8E67"/>
+</svg>

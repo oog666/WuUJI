@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1068" viewBox="0 0 1440 1068">
+<title>物迹 · D 方向六款图标优化</title>
+<defs><clipPath id="icon-mask"><rect width="256" height="256" rx="54"/></clipPath><symbol id="draft-D1" viewBox="0 0 256 256"><g clip-path="url(#icon-mask)">
+  
+  <rect width="256" height="256" fill="#FAF7F2"/>
+  <path d="M145 49H85C65 49 49 65 49 85V171C49 191 65 207 85 207H171C191 207 207 191 207 171V111" fill="none" stroke="#D97742" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M135 88H112C99 88 88 99 88 112V144C88 157 99 168 112 168H144C157 168 168 157 168 144V121" fill="none" stroke="#BC6030" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="188" cy="68" r="22" fill="#3F8E67"/>
+</g><rect x="1" y="1" width="254" height="254" rx="53" fill="none" stroke="#26211D" stroke-opacity=".065" stroke-width="2"/></symbol>
+<symbol id="draft-D2" viewBox="0 0 256 256"><g clip-path="url(#icon-mask)">
+  
+  <rect width="256" height="256" fill="#BC6030"/>
+  <path d="M173 49H86C65 49 49 65 49 86V170C49 191 65 207 86 207H170C191 207 207 191 207 170V113C207 98 195 86 180 86H113C98 86 86 98 86 113V144C86 159 98 171 113 171H143C158 171 170 159 170 144V129" fill="none" stroke="#FFFDF9" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="128" r="16" fill="#C5E4D3"/>
+</g><rect x="1" y="1" width="254" height="254" rx="53" fill="none" stroke="#26211D" stroke-opacity=".065" stroke-width="2"/></symbol>
+<symbol id="draft-D3" viewBox="0 0 256 256"><g clip-path="url(#icon-mask)">
+  
+  <rect width="256" height="256" fill="#EFF5F9"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="16">
+    <path d="M134 49H82C64 49 49 64 49 82V134M122 207H174C192 207 207 192 207 174V122" stroke="#456E91"/>
+    <path d="M126 88H109C97 88 88 97 88 109V126M130 168H147C159 168 168 159 168 147V130" stroke="#305474"/>
+  </g>
+  <circle cx="128" cy="128" r="17" fill="#D97742"/>
+</g><rect x="1" y="1" width="254" height="254" rx="53" fill="none" stroke="#26211D" stroke-opacity=".065" stroke-width="2"/></symbol>
+<symbol id="draft-D4" viewBox="0 0 256 256"><g clip-path="url(#icon-mask)">
+  
+  <rect width="256" height="256" fill="#395830"/>
+  <path d="M49 81V170C49 190 66 207 86 207H170C190 207 207 190 207 170V81" fill="none" stroke="#F3F6EB" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M88 111V144C88 157 99 168 112 168H144C157 168 168 157 168 144V111" fill="none" stroke="#C4EAA8" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="67" r="23" fill="#F6BE68"/>
+</g><rect x="1" y="1" width="254" height="254" rx="53" fill="none" stroke="#26211D" stroke-opacity=".065" stroke-width="2"/></symbol>
+<symbol id="draft-D5" viewBox="0 0 256 256"><g clip-path="url(#icon-mask)">
+  
+  <rect width="256" height="256" fill="#F4E7CF"/>
+  <path d="M94 67L51 110C41 120 41 136 51 146L110 205C120 215 136 215 146 205L205 146C215 136 215 120 205 110L162 67" fill="none" stroke="#92552C" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M104 105L87 122C83 126 83 130 87 134L123 170C126 173 130 173 133 170L169 134C173 130 173 126 169 122L152 105" fill="none" stroke="#733A1D" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="54" r="20" fill="#3F8E67"/>
+</g><rect x="1" y="1" width="254" height="254" rx="53" fill="none" stroke="#26211D" stroke-opacity=".065" stroke-width="2"/></symbol>
+<symbol id="draft-D6" viewBox="0 0 256 256"><g clip-path="url(#icon-mask)">
+  
+  <rect width="256" height="256" fill="#FFF2F4"/>
+  <path d="M145 49H85C65 49 49 65 49 85V171C49 191 65 207 85 207H171C191 207 207 191 207 171V111" fill="none" stroke="#AD526A" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="88" y="88" width="80" height="80" rx="22" fill="#903950"/>
+  <circle cx="188" cy="68" r="22" fill="#3F8E67"/>
+</g><rect x="1" y="1" width="254" height="254" rx="53" fill="none" stroke="#26211D" stroke-opacity=".065" stroke-width="2"/></symbol>
+<symbol id="original-D" viewBox="0 0 256 256"><g clip-path="url(#icon-mask)">
+  
+  <rect width="256" height="256" fill="#FAF7F2"/>
+  <path d="M145 49H84C64 49 49 64 49 84V172C49 192 64 207 84 207H172C192 207 207 192 207 172V111" fill="none" stroke="#D97742" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M135 88H111C98 88 88 98 88 111V145C88 158 98 168 111 168H145C158 168 168 158 168 145V121" fill="none" stroke="#BC6030" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="188" cy="67" r="22" fill="#3F8E67"/>
+</g><rect x="1" y="1" width="254" height="254" rx="53" fill="none" stroke="#26211D" stroke-opacity=".065" stroke-width="2"/></symbol>
+<symbol id="theme-warm-cream" viewBox="0 0 256 256"><g clip-path="url(#icon-mask)">
+  
+  <rect width="256" height="256" fill="#FAF7F2"/>
+  <path d="M145 49H85C65 49 49 65 49 85V171C49 191 65 207 85 207H171C191 207 207 191 207 171V111" fill="none" stroke="#D97742" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M135 88H112C99 88 88 99 88 112V144C88 157 99 168 112 168H144C157 168 168 157 168 144V121" fill="none" stroke="#BC6030" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="188" cy="68" r="22" fill="#3F8E67"/>
+</g><rect x="1" y="1" width="254" height="254" rx="53" fill="none" stroke="#26211D" stroke-opacity=".065" stroke-width="2"/></symbol>
+<symbol id="theme-warm-dark" viewBox="0 0 256 256"><g clip-path="url(#icon-mask)">
+  
+  <rect width="256" height="256" fill="#1B1714"/>
+  <path d="M145 49H85C65 49 49 65 49 85V171C49 191 65 207 85 207H171C191 207 207 191 207 171V111" fill="none" stroke="#F1A575" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M135 88H112C99 88 88 99 88 112V144C88 157 99 168 112 168H144C157 168 168 157 168 144V121" fill="none" stroke="#FFC69E" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="188" cy="68" r="22" fill="#8ED5AB"/>
+</g><rect x="1" y="1" width="254" height="254" rx="53" fill="none" stroke="#26211D" stroke-opacity=".065" stroke-width="2"/></symbol>
+<symbol id="theme-matcha" viewBox="0 0 256 256"><g clip-path="url(#icon-mask)">
+  
+  <rect width="256" height="256" fill="#F3F6EB"/>
+  <path d="M145 49H85C65 49 49 65 49 85V171C49 191 65 207 85 207H171C191 207 207 191 207 171V111" fill="none" stroke="#557744" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M135 88H112C99 88 88 99 88 112V144C88 157 99 168 112 168H144C157 168 168 157 168 144V121" fill="none" stroke="#395830" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="188" cy="68" r="22" fill="#D98A1C"/>
+</g><rect x="1" y="1" width="254" height="254" rx="53" fill="none" stroke="#26211D" stroke-opacity=".065" stroke-width="2"/></symbol>
+<symbol id="theme-kraft" viewBox="0 0 256 256"><g clip-path="url(#icon-mask)">
+  
+  <rect width="256" height="256" fill="#F4E7CF"/>
+  <path d="M145 49H85C65 49 49 65 49 85V171C49 191 65 207 85 207H171C191 207 207 191 207 171V111" fill="none" stroke="#92552C" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M135 88H112C99 88 88 99 88 112V144C88 157 99 168 112 168H144C157 168 168 157 168 144V121" fill="none" stroke="#733A1D" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="188" cy="68" r="22" fill="#3F8E67"/>
+</g><rect x="1" y="1" width="254" height="254" rx="53" fill="none" stroke="#26211D" stroke-opacity=".065" stroke-width="2"/></symbol>
+<symbol id="theme-mist-blue" viewBox="0 0 256 256"><g clip-path="url(#icon-mask)">
+  
+  <rect width="256" height="256" fill="#EFF5F9"/>
+  <path d="M145 49H85C65 49 49 65 49 85V171C49 191 65 207 85 207H171C191 207 207 191 207 171V111" fill="none" stroke="#456E91" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M135 88H112C99 88 88 99 88 112V144C88 157 99 168 112 168H144C157 168 168 157 168 144V121" fill="none" stroke="#305474" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="188" cy="68" r="22" fill="#D97742"/>
+</g><rect x="1" y="1" width="254" height="254" rx="53" fill="none" stroke="#26211D" stroke-opacity=".065" stroke-width="2"/></symbol>
+<symbol id="theme-sakura" viewBox="0 0 256 256"><g clip-path="url(#icon-mask)">
+  
+  <rect width="256" height="256" fill="#FFF2F4"/>
+  <path d="M145 49H85C65 49 49 65 49 85V171C49 191 65 207 85 207H171C191 207 207 191 207 171V111" fill="none" stroke="#AD526A" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M135 88H112C99 88 88 99 88 112V144C88 157 99 168 112 168H144C157 168 168 157 168 144V121" fill="none" stroke="#903950" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="188" cy="68" r="22" fill="#3F8E67"/>
+</g><rect x="1" y="1" width="254" height="254" rx="53" fill="none" stroke="#26211D" stroke-opacity=".065" stroke-width="2"/></symbol></defs>
+<rect width="1440" height="1068" fill="#F6F2EB"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="68" y="55" font-size="21" fill="#BC6030" font-weight="600" text-anchor="start">物迹 / SpotBox</text>
+<text x="68" y="102" font-size="40" fill="#26211D" font-weight="700" text-anchor="start">D 方向 · 图形与配色优化</text>
+<use href="#original-D" x="1119" y="43" width="67" height="67"/>
+<text x="1204" y="73" font-size="21" fill="#26211D" font-weight="600" text-anchor="start">原 D 方案</text>
+<text x="1204" y="102" font-size="18" fill="#7A7067" font-weight="400" text-anchor="start">物有其位</text>
+<rect x="68" y="142" width="424" height="346" rx="24" fill="#FFFDF9" stroke="#E8E0D6" stroke-width="1.5"/>
+<use href="#draft-D1" x="168" y="162" width="224" height="224"/>
+<text x="94" y="422" font-size="26" fill="#26211D" font-weight="600" text-anchor="start">D1 · 双层归位</text>
+<text x="94" y="456" font-size="18" fill="#7A7067" font-weight="400" text-anchor="start">经典开口 · 奶油暖橙</text>
+<use href="#draft-D1" x="414" y="401" width="52" height="52"/>
+<rect x="508" y="142" width="424" height="346" rx="24" fill="#FFFDF9" stroke="#E8E0D6" stroke-width="1.5"/>
+<use href="#draft-D2" x="608" y="162" width="224" height="224"/>
+<text x="534" y="422" font-size="26" fill="#26211D" font-weight="600" text-anchor="start">D2 · 一笔寻迹</text>
+<text x="534" y="456" font-size="18" fill="#7A7067" font-weight="400" text-anchor="start">连续回环 · 暖橙反白</text>
+<use href="#draft-D2" x="854" y="401" width="52" height="52"/>
+<rect x="948" y="142" width="424" height="346" rx="24" fill="#FFFDF9" stroke="#E8E0D6" stroke-width="1.5"/>
+<use href="#draft-D3" x="1048" y="162" width="224" height="224"/>
+<text x="974" y="422" font-size="26" fill="#26211D" font-weight="600" text-anchor="start">D3 · 对角定位</text>
+<text x="974" y="456" font-size="18" fill="#7A7067" font-weight="400" text-anchor="start">扫描焦点 · 雾蓝书房</text>
+<use href="#draft-D3" x="1294" y="401" width="52" height="52"/>
+<rect x="68" y="508" width="424" height="346" rx="24" fill="#FFFDF9" stroke="#E8E0D6" stroke-width="1.5"/>
+<use href="#draft-D4" x="168" y="528" width="224" height="224"/>
+<text x="94" y="788" font-size="26" fill="#26211D" font-weight="600" text-anchor="start">D4 · 层层收纳</text>
+<text x="94" y="822" font-size="18" fill="#7A7067" font-weight="400" text-anchor="start">开放式容器 · 深抹茶</text>
+<use href="#draft-D4" x="414" y="767" width="52" height="52"/>
+<rect x="508" y="508" width="424" height="346" rx="24" fill="#FFFDF9" stroke="#E8E0D6" stroke-width="1.5"/>
+<use href="#draft-D5" x="608" y="528" width="224" height="224"/>
+<text x="534" y="788" font-size="26" fill="#26211D" font-weight="600" text-anchor="start">D5 · 菱形归位</text>
+<text x="534" y="822" font-size="18" fill="#7A7067" font-weight="400" text-anchor="start">旋转层级 · 复古牛皮纸</text>
+<use href="#draft-D5" x="854" y="767" width="52" height="52"/>
+<rect x="948" y="508" width="424" height="346" rx="24" fill="#FFFDF9" stroke="#E8E0D6" stroke-width="1.5"/>
+<use href="#draft-D6" x="1048" y="528" width="224" height="224"/>
+<text x="974" y="788" font-size="26" fill="#26211D" font-weight="600" text-anchor="start">D6 · 方中有物</text>
+<text x="974" y="822" font-size="18" fill="#7A7067" font-weight="400" text-anchor="start">方块与圆点 · 樱花和纸</text>
+<use href="#draft-D6" x="1294" y="767" width="52" height="52"/>
+<rect x="68" y="882" width="1304" height="157" rx="22" fill="#FFFDF9" stroke="#E8E0D6" stroke-width="1.5"/>
+<text x="92" y="950" font-size="26" fill="#26211D" font-weight="600" text-anchor="start">D1 配色探索</text>
+<text x="92" y="980" font-size="18" fill="#7A7067" font-weight="400" text-anchor="start">同一构图的六款色系</text>
+<use href="#theme-warm-cream" x="313" y="917" width="82" height="82"/>
+<text x="354" y="1024" font-size="18" fill="#5E554D" font-weight="500" text-anchor="middle">奶油暖橙</text>
+<use href="#theme-warm-dark" x="487" y="917" width="82" height="82"/>
+<text x="528" y="1024" font-size="18" fill="#5E554D" font-weight="500" text-anchor="middle">暖橙深色</text>
+<use href="#theme-matcha" x="661" y="917" width="82" height="82"/>
+<text x="702" y="1024" font-size="18" fill="#5E554D" font-weight="500" text-anchor="middle">抹茶手账</text>
+<use href="#theme-kraft" x="835" y="917" width="82" height="82"/>
+<text x="876" y="1024" font-size="18" fill="#5E554D" font-weight="500" text-anchor="middle">复古牛皮纸</text>
+<use href="#theme-mist-blue" x="1009" y="917" width="82" height="82"/>
+<text x="1050" y="1024" font-size="18" fill="#5E554D" font-weight="500" text-anchor="middle">雾蓝书房</text>
+<use href="#theme-sakura" x="1183" y="917" width="82" height="82"/>
+<text x="1224" y="1024" font-size="18" fill="#5E554D" font-weight="500" text-anchor="middle">樱花和纸</text>
+</g></svg>

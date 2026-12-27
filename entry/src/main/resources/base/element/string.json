@@ -1,0 +1,42 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "物迹家庭收纳"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "物迹主界面"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "物迹收纳"
+    },
+    {
+      "name": "form_ability_label",
+      "value": "物迹临期守卫"
+    },
+    {
+      "name": "form_ability_desc",
+      "value": "物迹桌面临期预警卡片"
+    },
+    {
+      "name": "widget_display_name",
+      "value": "物迹临期守卫"
+    },
+    {
+      "name": "widget_desc",
+      "value": "展示药箱与耗材的临期预警"
+    },
+    { "name": "backup_ability_label", "value": "整机备份与恢复" },
+    { "name": "backup_ability_desc", "value": "通过系统备份和手机克隆迁移收纳数据与偏好" },
+    { "name": "box_peek_name", "value": "收纳盒一览" },
+    { "name": "box_peek_desc", "value": "在桌面查看指定收纳盒的物品贴纸" },
+    { "name": "quick_tools_name", "value": "收纳快捷工具" },
+    { "name": "quick_tools_desc", "value": "快速唤醒语音管家、搜索、扫码和查看临期" },
+    { "name": "perm_microphone_reason", "value": "用于端侧离线语音识别收纳指令，录音仅在内存实时转写，不保存音频且不联网" },
+    { "name": "shortcut_voice_label", "value": "一句话收纳" },
+    { "name": "shortcut_scan_label", "value": "扫码找盒" },
+    { "name": "shortcut_expiry_label", "value": "查看临期" }
+  ]
+}

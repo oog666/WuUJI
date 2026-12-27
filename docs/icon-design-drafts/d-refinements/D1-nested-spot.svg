@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256">
+  <title>物迹 · D1 双层归位</title>
+  <rect width="256" height="256" fill="#FAF7F2"/>
+  <path d="M145 49H85C65 49 49 65 49 85V171C49 191 65 207 85 207H171C191 207 207 191 207 171V111" fill="none" stroke="#D97742" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M135 88H112C99 88 88 99 88 112V144C88 157 99 168 112 168H144C157 168 168 157 168 144V121" fill="none" stroke="#BC6030" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="188" cy="68" r="22" fill="#3F8E67"/>
+</svg>

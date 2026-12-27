@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256">
+  <title>物迹 · 手账卡片</title>
+  <rect width="256" height="256" fill="#FAF7F2"/>
+  <rect x="48" y="54" width="160" height="23" rx="11.5" fill="#D97742"/>
+  <rect x="46" y="92" width="164" height="111" rx="23" fill="#FFFFFF" stroke="#E5D8CA" stroke-width="3"/>
+  <g fill="#DFD1C1">
+    <circle cx="72" cy="129" r="8"/><circle cx="100" cy="129" r="8"/>
+    <circle cx="156" cy="129" r="8"/><circle cx="184" cy="129" r="8"/>
+    <circle cx="72" cy="166" r="8"/><circle cx="100" cy="166" r="8"/>
+    <circle cx="128" cy="166" r="8"/><circle cx="156" cy="166" r="8"/>
+  </g>
+  <circle cx="128" cy="129" r="8" fill="#D97742"/>
+  <circle cx="184" cy="166" r="8" fill="#3F8E67"/>
+</svg>

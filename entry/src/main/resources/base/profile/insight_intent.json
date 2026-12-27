@@ -1,0 +1,58 @@
+{
+  "insightIntents": [
+    {
+      "intentName": "SearchSpotBoxItem",
+      "domain": "SpotBox",
+      "intentVersion": "1.0.0",
+      "srcEntry": "./ets/insightintents/SpotBoxIntentExecutor.ets",
+      "uiAbility": {
+        "ability": "EntryAbility",
+        "executeMode": [
+          "foreground"
+        ]
+      },
+      "displayName": "搜索收纳物品",
+      "inputParams": [
+        {
+          "name": "searchKeyword",
+          "type": "string",
+          "required": false
+        }
+      ]
+    },
+    {
+      "intentName": "ViewExpiringItems",
+      "domain": "SpotBox",
+      "intentVersion": "1.0.0",
+      "srcEntry": "./ets/insightintents/SpotBoxIntentExecutor.ets",
+      "uiAbility": {
+        "ability": "EntryAbility",
+        "executeMode": [
+          "foreground"
+        ]
+      },
+      "displayName": "查看临期物品",
+      "inputParams": []
+    },
+    {
+      "intentName": "OpenSpotBox",
+      "domain": "SpotBox",
+      "intentVersion": "1.0.0",
+      "srcEntry": "./ets/insightintents/SpotBoxIntentExecutor.ets",
+      "uiAbility": {
+        "ability": "EntryAbility",
+        "executeMode": [
+          "foreground"
+        ]
+      },
+      "displayName": "打开收纳盒",
+      "inputParams": [
+        {
+          "name": "boxId",
+          "type": "string",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "shortcuts": [
+    {
+      "shortcutId": "shortcut_voice_command",
+      "label": "$string:shortcut_voice_label",
+      "icon": "$media:shortcut_icon_voice",
+      "wants": [
+        {
+          "bundleName": "com.wuji.spotbox",
+          "moduleName": "entry",
+          "abilityName": "EntryAbility",
+          "parameters": {
+            "quickAction": "voice",
+            "autoListen": "true"
+          }
+        }
+      ]
+    },
+    {
+      "shortcutId": "shortcut_scan",
+      "label": "$string:shortcut_scan_label",
+      "icon": "$media:shortcut_icon_scan",
+      "wants": [
+        {
+          "bundleName": "com.wuji.spotbox",
+          "moduleName": "entry",
+          "abilityName": "EntryAbility",
+          "parameters": {
+            "quickAction": "scan"
+          }
+        }
+      ]
+    },
+    {
+      "shortcutId": "shortcut_expiry",
+      "label": "$string:shortcut_expiry_label",
+      "icon": "$media:shortcut_icon_expiry",
+      "wants": [
+        {
+          "bundleName": "com.wuji.spotbox",
+          "moduleName": "entry",
+          "abilityName": "EntryAbility",
+          "parameters": {
+            "quickAction": "expiry"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "allowToBackupRestore": true,
+  "fullBackupOnly": false,
+  "includes": [
+    "data/storage/el2/database/",
+    "data/storage/el2/base/preferences/",
+    "data/storage/el2/base/haps/*/preferences/",
+    "data/storage/el2/base/haps/entry/files/stickers/",
+    "data/storage/el2/base/haps/entry/files/sticker_sources/",
+    "data/storage/el2/base/haps/entry/files/attachments/",
+    "data/storage/el2/base/haps/entry/files/maps/"
+  ],
+  "excludes": [
+    "data/storage/el2/base/haps/entry/cache/",
+    "data/storage/el2/base/haps/entry/files/restore_snapshots/",
+    "data/storage/el2/base/haps/entry/files/stickers_staging/",
+    "data/storage/el2/base/haps/entry/files/stickers_bak/"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#1B1714"
+    },
+    {
+      "name": "widget_bg",
+      "value": "#393532"
+    },
+    {
+      "name": "widget_stroke",
+      "value": "#544D48"
+    },
+    {
+      "name": "widget_text_main",
+      "value": "#F3EDE4"
+    },
+    {
+      "name": "widget_text_sub",
+      "value": "#D2C8BC"
+    },
+    {
+      "name": "widget_text_aux",
+      "value": "#B9ADA2"
+    },
+    {
+      "name": "widget_brick",
+      "value": "#FF9995"
+    },
+    {
+      "name": "widget_brick_soft",
+      "value": "#502B2B"
+    },
+    {
+      "name": "widget_amber",
+      "value": "#F6BE68"
+    },
+    {
+      "name": "widget_amber_soft",
+      "value": "#493519"
+    }
+  ]
+}

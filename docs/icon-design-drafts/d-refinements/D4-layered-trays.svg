@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256">
+  <title>物迹 · D4 层层收纳</title>
+  <rect width="256" height="256" fill="#395830"/>
+  <path d="M49 81V170C49 190 66 207 86 207H170C190 207 207 190 207 170V81" fill="none" stroke="#F3F6EB" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M88 111V144C88 157 99 168 112 168H144C157 168 168 157 168 144V111" fill="none" stroke="#C4EAA8" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="67" r="23" fill="#F6BE68"/>
+</svg>

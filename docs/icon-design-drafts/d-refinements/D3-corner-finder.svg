@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256">
+  <title>物迹 · D3 对角定位</title>
+  <rect width="256" height="256" fill="#EFF5F9"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="16">
+    <path d="M134 49H82C64 49 49 64 49 82V134M122 207H174C192 207 207 192 207 174V122" stroke="#456E91"/>
+    <path d="M126 88H109C97 88 88 97 88 109V126M130 168H147C159 168 168 159 168 147V130" stroke="#305474"/>
+  </g>
+  <circle cx="128" cy="128" r="17" fill="#D97742"/>
+</svg>

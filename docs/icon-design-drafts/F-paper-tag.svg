@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256">
+  <title>物迹 · 物品贴纸</title>
+  <rect width="256" height="256" fill="#D97742"/>
+  <g transform="rotate(-9 128 128)">
+    <path d="M84 49H172C184 49 193 58 193 70V161L150 204H84C72 204 63 195 63 183V70C63 58 72 49 84 49Z" fill="#FFFDF9"/>
+    <path d="M150 204V175C150 167 156 161 164 161H193Z" fill="#F3C4A7" stroke="#FFFDF9" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="84" y="76" width="88" height="14" rx="7" fill="#D97742"/>
+    <g fill="#E3D1BD">
+      <circle cx="94" cy="119" r="7.5"/><circle cx="128" cy="119" r="7.5"/>
+      <circle cx="94" cy="148" r="7.5"/><circle cx="128" cy="148" r="7.5"/>
+    </g>
+    <circle cx="162" cy="119" r="7.5" fill="#3F8E67"/>
+  </g>
+</svg>

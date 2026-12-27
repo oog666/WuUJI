@@ -1,0 +1,12 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/BoxDetailPage",
+    "pages/ItemEditPage",
+    "pages/BatchIntakePage",
+    "pages/TagStudioPage",
+    "pages/LabelBatchPage",
+    "pages/NfcBatchPage",
+    "pages/SpaceMapPage"
+  ]
+}

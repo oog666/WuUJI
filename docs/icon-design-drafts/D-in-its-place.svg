@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256">
+  <title>物迹 · 物有其位</title>
+  <rect width="256" height="256" fill="#FAF7F2"/>
+  <path d="M145 49H84C64 49 49 64 49 84V172C49 192 64 207 84 207H172C192 207 207 192 207 172V111" fill="none" stroke="#D97742" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M135 88H111C98 88 88 98 88 111V145C88 158 98 168 111 168H145C158 168 168 158 168 145V121" fill="none" stroke="#BC6030" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="188" cy="67" r="22" fill="#3F8E67"/>
+</svg>
